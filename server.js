@@ -2,6 +2,10 @@ const express = require("express");
 const jwt = require("jsonwebtoken");
 const app = express();
 app.use(express.json());
+app.get("/", (req, res) => {
+  res.send(`<html><body><h1>Roll No: 24WH1A05T3 (h3)</h1><p>Welcome to exp11-jwt-auth.</p></body></html>`);
+});
+
 
 const secret = "replace_this_with_secure_secret";
 let students = [
